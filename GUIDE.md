@@ -84,7 +84,7 @@ Ask for everything once, let the client own every account, and nothing counts un
 ## 3 ways forward
 
 - **Do it yourself:** clients who start fast soon ask where things are at. The free guide "The Portal That Answers Where Are We At?" is next: https://ekaistone.com/training
-- **With me:** a Strategy Call, $750, 60 minutes on your onboarding and delivery: https://ekaistone.com/strategy-session
+- **With me:** a Strategy Session, $750, 60 minutes on your onboarding and delivery: https://ekaistone.com/strategy-session
 - **Done for you:** the Jupiter Portal System, a client portal built for your business with onboarding inside it. By quote. Builds start with the $150 Discovery Call: https://ekaistone.com/portal-system
 
 Free to use. (c) Jupiter Revenue Systems. Don't resell.
